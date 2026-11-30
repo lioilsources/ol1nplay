@@ -32,3 +32,5 @@ build/
 .flutter-plugins-dependencies
 lib/**/secrets.dart
 # devconv:end
+# iOS signing team stays local; CI passes IOS_TEAM_ID
+app_remote/ios/Flutter/Team.xcconfig

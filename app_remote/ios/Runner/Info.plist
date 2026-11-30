@@ -24,8 +24,23 @@
 	<string>????</string>
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_ol1nplay._tcp</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>The camera scans the pairing QR code shown by the desktop app.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Elfton Remote controls the Elfton Player engine on your computer over the local network.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
@@ -66,18 +81,5 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
-	<key>NSLocalNetworkUsageDescription</key>
-	<string>Elfton Remote controls the Elfton Player engine on your computer over the local network.</string>
-	<key>NSBonjourServices</key>
-	<array>
-		<string>_ol1nplay._tcp</string>
-	</array>
-	<key>NSCameraUsageDescription</key>
-	<string>The camera scans the pairing QR code shown by the desktop app.</string>
-	<key>NSAppTransportSecurity</key>
-	<dict>
-		<key>NSAllowsLocalNetworking</key>
-		<true/>
-	</dict>
 </dict>
 </plist>

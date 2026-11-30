@@ -16,7 +16,7 @@ make apps        # shared, app_desktop, app_remote: pub get + analyze + test
 ```
 Další: `make engine`, `make engine-windows` (potřebuje `engine/ffmpeg-win`),
 `make dist-windows`. Prerekvizity a ruční test na Windows: `BUILD.md`.
-Release: push tagu `v*` spustí `.github/workflows/release.yml`.
+Release: push tagu `v*` spustí `release.yml` (Windows), `release-android.yml` a `release-ios.yml` (TestFlight); ruční kroky `docs/release.md`.
 
 ## Mapa
 - `engine/` — Go modul: `cmd/engine`, `decode`, `playback`, `asio`, `wasapi`, `sink/`, `library/`, `sysmode`, `api`, `protocol`, `ringbuf`

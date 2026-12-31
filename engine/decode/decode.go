@@ -6,6 +6,7 @@ package decode
 
 /*
 #cgo CFLAGS: -I${SRCDIR}/../native -std=c11
+#cgo linux CFLAGS: -D_DEFAULT_SOURCE
 #cgo !windows pkg-config: libavformat libavcodec libavutil
 #cgo windows CFLAGS: -I${SRCDIR}/../ffmpeg-win/include
 #cgo windows LDFLAGS: -L${SRCDIR}/../ffmpeg-win/lib -lavformat -lavcodec -lavutil
